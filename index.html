@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Jogo Colheita Sustentável - Projeto Agrinho 2026, Categoria 3.">
+  <meta name="keywords" content="agrinho, agro forte, futuro sustentável, produção, meio ambiente, agricultura sustentável, programação">
+  <title>Colheita Sustentável | Agrinho 2026</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo">
+    <div>
+      <span class="tag">AGRINHO 2026</span>
+      <h1>Colheita Sustentável</h1>
+      <p>Agro forte, futuro sustentável: equilíbrio entre produção e meio ambiente.</p>
+    </div>
+    <button id="btnSom" class="botao secundario" aria-label="Ativar ou desativar sons">Som: ligado</button>
+  </header>
+
+  <main class="layout">
+    <section class="painel jogo">
+      <canvas id="telaJogo" width="900" height="560" aria-label="Área principal do jogo Colheita Sustentável"></canvas>
+      <div class="acoes">
+        <button id="btnJogar" class="botao">Jogar</button>
+        <button id="btnComoJogar" class="botao secundario">Como jogar</button>
+        <button id="btnCreditos" class="botao secundario">Créditos</button>
+      </div>
+    </section>
+
+    <aside class="painel info" aria-label="Informações do jogo">
+      <h2>Indicadores</h2>
+      <div class="indicadores">
+        <p><strong>Pontos:</strong> <span id="pontos">0</span></p>
+        <p><strong>Vidas:</strong> <span id="vidas">3</span></p>
+        <p><strong>Tempo:</strong> <span id="tempo">60</span>s</p>
+        <p><strong>Fase:</strong> <span id="fase">Pomar</span></p>
+        <p><strong>Aproveitamento:</strong> <span id="aproveitamento">100%</span></p>
+      </div>
+      <h2>Missão</h2>
+      <p>Colha alimentos saudáveis, evite produtos contaminados e recolha resíduos para reciclagem. O objetivo é produzir mais sem agredir o ambiente.</p>
+      <h2>Controles</h2>
+      <p>Use o mouse ou toque na tela para selecionar os itens corretos. Pressione <strong>Espaço</strong> para iniciar ou reiniciar.</p>
+    </aside>
+  </main>
+
+  <section id="modal" class="modal escondido" role="dialog" aria-modal="true">
+    <div class="conteudo-modal">
+      <button id="fecharModal" class="fechar" aria-label="Fechar">×</button>
+      <h2 id="tituloModal">Como jogar</h2>
+      <p id="textoModal"></p>
+    </div>
+  </section>
+
+  <footer>
+    <p>Projeto desenvolvido em HTML, CSS e JavaScript - Categoria 3.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
